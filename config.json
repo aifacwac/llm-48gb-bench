@@ -1,0 +1,81 @@
+{
+  "llama_cpp": {
+    "tag": "b13642",
+    "dir": "tools/llama-b13642-cuda12.4",
+    "assets": [
+      "llama-b13642-bin-win-cuda-12.4-x64.zip",
+      "cudart-llama-bin-win-cuda-12.4-x64.zip"
+    ]
+  },
+  "paths": {
+    "models_dir": "models",
+    "results_dir": "results",
+    "article": "article/70b-on-48gb-vram.md"
+  },
+  "bench": {
+    "default_preset": "core",
+    "repetitions": 3,
+    "prompt_tokens": [512, 4096],
+    "gen_tokens": 128,
+    "threads": 8,
+    "gpu_layers": 99,
+    "flash_attn": "on",
+    "gpu_idle_util": 15,
+    "gpu_idle_mem_mb": 3000,
+    "gpu_idle_hold_seconds": 20,
+    "gpu_poll_seconds": 5,
+    "timeout_seconds": 2400
+  },
+  "models": [
+    {
+      "id": "qwen3-8b-q4km",
+      "label": "Qwen3-8B-Instruct",
+      "params_b": 8.2,
+      "quant": "Q4_K_M",
+      "repo": "Qwen/Qwen3-8B-GGUF",
+      "file": "Qwen3-8B-Q4_K_M.gguf",
+      "size_gb": 4.68,
+      "presets": ["core", "full"]
+    },
+    {
+      "id": "qwen3-32b-q4km",
+      "label": "Qwen3-32B",
+      "params_b": 32.8,
+      "quant": "Q4_K_M",
+      "repo": "Qwen/Qwen3-32B-GGUF",
+      "file": "Qwen3-32B-Q4_K_M.gguf",
+      "size_gb": 18.4,
+      "presets": ["core", "full"]
+    },
+    {
+      "id": "llama33-70b-q4km",
+      "label": "Llama-3.3-70B-Instruct",
+      "params_b": 70.6,
+      "quant": "Q4_K_M",
+      "repo": "bartowski/Llama-3.3-70B-Instruct-GGUF",
+      "file": "Llama-3.3-70B-Instruct-Q4_K_M.gguf",
+      "size_gb": 39.6,
+      "presets": ["core", "full"]
+    },
+    {
+      "id": "llama33-70b-q3km",
+      "label": "Llama-3.3-70B-Instruct",
+      "params_b": 70.6,
+      "quant": "Q3_K_M",
+      "repo": "bartowski/Llama-3.3-70B-Instruct-GGUF",
+      "file": "Llama-3.3-70B-Instruct-Q3_K_M.gguf",
+      "size_gb": 31.91,
+      "presets": ["full"]
+    },
+    {
+      "id": "qwen25-72b-q4km",
+      "label": "Qwen2.5-72B-Instruct",
+      "params_b": 72.7,
+      "quant": "Q4_K_M",
+      "repo": "bartowski/Qwen2.5-72B-Instruct-GGUF",
+      "file": "Qwen2.5-72B-Instruct-Q4_K_M.gguf",
+      "size_gb": 44.16,
+      "presets": ["full"]
+    }
+  ]
+}

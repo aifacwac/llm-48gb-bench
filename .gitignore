@@ -1,0 +1,11 @@
+# local artifacts (not for git)
+models/
+tools/
+logs/
+article/
+__pycache__/
+*.part
+*.pyc
+
+# generated results (samples live in examples/)
+results/
