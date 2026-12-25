@@ -57,7 +57,7 @@ python bench.py run --ids qwen3-8b-q4km --no-wait
 | Llama-3.3-70B-Instruct | Q3_K_M | 31.91 GiB | 615.88 | 576.72 | 18.68 | 34,716 MiB | 14,424 MiB | OK |
 | Qwen2.5-72B-Instruct | Q4_K_M | 44.15 GiB | 598.02 | 566.08 | 13.84 | 47,066 MiB | 2,074 MiB | OK |
 
-Raw files: `examples/sample-results.md`, `examples/sample-results.csv`.
+Raw files: `sample-results.md`, `sample-results.csv`.
 Your numbers will vary with driver, llama.cpp build, thermals and desktop load.
 
 ## Models
@@ -75,8 +75,8 @@ Each model is governed by its own license — check the model card.
 
 ## Articles
 
-- Zenn: `<ZENN_URL>`
-- note (paid, detailed data & troubleshooting): `<NOTE_URL>`
+- Zenn: https://zenn.dev/aifacwac/articles/c408e1a86666f4
+- note (paid, detailed data & troubleshooting): 公開準備中
 
 ## License
 
