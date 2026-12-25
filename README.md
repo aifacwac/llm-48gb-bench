@@ -76,7 +76,7 @@ Each model is governed by its own license — check the model card.
 ## Articles
 
 - Zenn: https://zenn.dev/aifacwac/articles/c408e1a86666f4
-- note (paid, detailed data & troubleshooting): 公開準備中
+- note (paid, detailed data & troubleshooting): https://note.com/ai_dreamer/n/n79bba2f58baa
 
 ## License
 
